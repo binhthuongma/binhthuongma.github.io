@@ -1,0 +1,19 @@
+media:
+  input: img
+  output: /img
+content:
+  - name: library
+    label: Thư viện truyện
+    type: file
+    path: episodes.json
+    format: json
+    fields:
+      - name: episodes
+        label: Các tập truyện
+        type: object
+        list: true
+        fields:
+          - {name: number, label: Số tập, type: number, required: true}
+          - {name: title, label: Tên tập, type: string, required: true}
+          - {name: cover, label: Ảnh bìa, type: image, required: true}
+          - {name: pages, label: Trang truyện theo thứ tự đọc, type: image, list: true, required: true}
